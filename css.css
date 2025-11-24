@@ -1,0 +1,31 @@
+h2{
+	font-family: serif;
+	font-size:30px;
+	color: #000;
+}
+h3{
+	font-size: 20px;
+	font-family: serif;
+	color: #000;
+}
+h4{
+	font-family: sans-serif;
+	font-size: 15px;
+	color: #432eff;
+}
+.yellowBkg{
+	background-color:#f3f705;
+}
+.redRkg{
+	background-color:#f70d05;
+}
+
+.espana{
+	background-image: url(espana.jpeg);
+}
+.bluebkg{
+	background-color: #1509eb;
+}
+.milankg{
+	background-color: #d40d10;
+}
